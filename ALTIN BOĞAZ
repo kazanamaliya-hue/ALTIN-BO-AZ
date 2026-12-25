@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BETKOLİK — Resmi Bonus & Giriş</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#07090e',
+                        obsidianCard: '#10141d',
+                        gold: {
+                            300: '#fde68a',
+                            400: '#f5b942',
+                            500: '#d99b1e',
+                            600: '#b47b0f',
+                        },
+                        emeraldGlow: '#10b981',
+                        rubyGlow: '#e11d48',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #07090e;
+            color: #f8fafc;
+            overflow-x: hidden;
+            padding-bottom: 84px; /* Space for sticky bottom CTA bar */
+        }
+
+        /* Metallic Gold Text */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #fff3b0 0%, #f5b942 45%, #fde68a 70%, #b47b0f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(16, 20, 29, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(245, 185, 66, 0.18);
+        }
+
+        /* Primary Pulsing Affiliate CTA Button */
+        .btn-cta-gold {
+            background: linear-gradient(135deg, #f5b942 0%, #fde68a 50%, #d99b1e 100%);
+            background-size: 200% auto;
+            color: #07090e;
+            box-shadow: 0 0 28px rgba(245, 185, 66, 0.45);
+            transition: all 0.25s ease;
+            animation: cta-pulse 2.2s infinite;
+        }
+        .btn-cta-gold:hover {
+            background-position: right center;
+            box-shadow: 0 0 42px rgba(245, 185, 66, 0.8);
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        @keyframes cta-pulse {
+            0%, 100% { box-shadow: 0 0 22px rgba(245, 185, 66, 0.45); }
+            50% { box-shadow: 0 0 44px rgba(245, 185, 66, 0.85), 0 0 12px rgba(253, 230, 138, 0.6); }
+        }
+
+        /* Secondary Offer Buttons */
+        .btn-emerald {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.35);
+            transition: all 0.25s ease;
+        }
+        .btn-emerald:hover {
+            box-shadow: 0 0 30px rgba(16, 185, 129, 0.65);
+            transform: translateY(-2px);
+        }
+
+        .btn-ruby {
+            background: linear-gradient(135deg, #e11d48 0%, #be123c 100%);
+            box-shadow: 0 0 20px rgba(225, 29, 72, 0.35);
+            transition: all 0.25s ease;
+        }
+        .btn-ruby:hover {
+            box-shadow: 0 0 30px rgba(225, 29, 72, 0.65);
+            transform: translateY(-2px);
+        }
+
+        /* Floating SVG Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-14px) rotate(2deg); }
+        }
+        @keyframes float-alt {
+            0%, 100% { transform: translateY(0px) rotate(-8deg); }
+            50% { transform: translateY(12px) rotate(-4deg); }
+        }
+        @keyframes glow-breathe {
+            0%, 100% { opacity: 0.35; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.08); }
+        }
+        .animate-float { animation: float 5.5s ease-in-out infinite; }
+        .animate-float-alt { animation: float-alt 6.5s ease-in-out infinite; }
+        .animate-glow { animation: glow-breathe 4s ease-in-out infinite; }
+
+        /* Offer Card Hover */
+        .offer-card {
+            transition: all 0.3s ease;
+        }
+        .offer-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(245, 185, 66, 0.65);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-400 selection:text-obsidian">
+
+    <!-- Ambient Background Glows -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-32 -left-32 w-96 h-96 bg-gold-400/15 rounded-full blur-[130px] animate-glow"></div>
+        <div class="absolute top-1/3 -right-32 w-[28rem] h-[28rem] bg-emeraldGlow/10 rounded-full blur-[140px] animate-glow" style="animation-delay: 1.5s;"></div>
+        <div class="absolute bottom-10 left-1/4 w-96 h-96 bg-rubyGlow/10 rounded-full blur-[130px] animate-glow" style="animation-delay: 2.5s;"></div>
+    </div>
+
+    <!-- Top Minimal Header -->
+    <header class="sticky top-0 z-40 glass border-b border-gold-400/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-300 via-gold-400 to-gold-600 p-[2px] shadow-lg shadow-gold-400/20">
+                    <div class="w-full h-full bg-obsidian rounded-[10px] flex items-center justify-center">
+                        <i class="fa-solid fa-crown text-gold-400 text-lg"></i>
+                    </div>
+                </div>
+                <div class="flex flex-col leading-none">
+                    <span class="font-serif font-black text-lg sm:text-xl tracking-wide text-gold-gradient">BETKOLİK</span>
+                    <span class="text-[10px] text-emeraldGlow font-bold tracking-[0.2em] uppercase mt-0.5">Resmi Güncel Giriş</span>
+                </div>
+            </a>
+
+            <!-- Affiliate URL: Betkolik -->
+            <a href="https://www.betkolik1289.com/?btag=2145772" target="_blank" rel="nofollow sponsored"
+               class="btn-cta-gold px-4 sm:px-6 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm flex items-center gap-2">
+                <span>Hemen Giriş Yap</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION (High-Converting Pre-Lander) -->
+    <section class="relative z-10 pt-10 pb-14 sm:pt-16 sm:pb-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Left Copy & CTA -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <!-- Slogan Badge -->
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-400/10 border border-gold-400/35 mb-5">
+                        <span class="w-2 h-2 rounded-full bg-emeraldGlow animate-ping"></span>
+                        <span class="text-xs font-bold text-gold-300 uppercase tracking-wider">Betkolik Güncel Giriş Adresi • 2026</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight mb-4">
+                        <span class="text-gold-gradient">500 TL + 500</span><br>
+                        <span class="text-white">Freespin Fırsatı</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-gray-300 max-w-xl mx-auto lg:mx-0 mb-6 leading-relaxed">
+                        <strong class="text-emeraldGlow">Büyük Kazançların Tek Adresi!</strong> Deneme bonusu, %15 çevrimsiz yatırım ve 5.000 TL'ye varan %100 hoş geldin avantajlarıyla Betkolik dünyasına hemen katılın.
+                    </p>
+
+                    <!-- Countdown Timer -->
+                    <div class="inline-flex flex-col items-center lg:items-start mb-7">
+                        <span class="text-[11px] font-bold uppercase tracking-widest text-rubyGlow mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-fire"></i> Sınırlı Süreli Bonus Teklifi
+                        </span>
+                        <div class="flex items-center gap-2.5 sm:gap-3" id="countdown-timer">
+                            <div class="glass px-3.5 py-2.5 rounded-xl text-center min-w-[64px]">
+                                <div id="cd-hours" class="text-xl sm:text-2xl font-black text-gold-400 font-mono">02</div>
+                                <div class="text-[10px] text-gray-400 uppercase font-semibold">Saat</div>
+                            </div>
+                            <span class="text-gold-400 font-bold text-xl">:</span>
+                            <div class="glass px-3.5 py-2.5 rounded-xl text-center min-w-[64px]">
+                                <div id="cd-mins" class="text-xl sm:text-2xl font-black text-gold-400 font-mono">45</div>
+                                <div class="text-[10px] text-gray-400 uppercase font-semibold">Dakika</div>
+                            </div>
+                            <span class="text-gold-400 font-bold text-xl">:</span>
+                            <div class="glass px-3.5 py-2.5 rounded-xl text-center min-w-[64px]">
+                                <div id="cd-secs" class="text-xl sm:text-2xl font-black text-rubyGlow font-mono">19</div>
+                                <div class="text-[10px] text-gray-400 uppercase font-semibold">Saniye</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MASSIVE PRIMARY AFFILIATE CTA BUTTON -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="https://www.betkolik1289.com/?btag=2145772" target="_blank" rel="nofollow sponsored"
+                           class="btn-cta-gold w-full sm:w-auto px-8 sm:px-10 py-4 sm:py-5 rounded-2xl text-base sm:text-lg font-black tracking-wide flex items-center justify-center gap-3 text-center">
+                            <span>BONUSU AL &amp; GİRİŞ YAP →</span>
+                        </a>
+                    </div>
+                    <p class="text-[11px] text-gray-400 mt-3 flex items-center justify-center lg:justify-start gap-2">
+                        <i class="fa-solid fa-shield-halved text-emeraldGlow"></i>
+                        Resmi &amp; Güncel Giriş Adresi • 18+ • Sadece Yeni Üyelere Özel
+                    </p>
+                </div>
+
+                <!-- Right Custom Animated SVG Graphic (Crown, Poker Chips & Cards) -->
+                <div class="lg:col-span-5 relative flex items-center justify-center min-h-[300px] sm:min-h-[360px]">
+                    <!-- Central Glow Ring -->
+                    <div class="absolute w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-tr from-gold-400/25 via-emeraldGlow/15 to-rubyGlow/25 blur-3xl animate-glow"></div>
+
+                    <!-- Floating Playing Cards SVG (Left) -->
+                    <svg class="absolute left-2 sm:left-4 bottom-4 w-28 sm:w-32 animate-float-alt drop-shadow-[0_12px_25px_rgba(225,29,72,0.35)]" viewBox="0 0 100 140" fill="none">
+                        <rect x="4" y="4" width="92" height="132" rx="14" fill="#10141d" stroke="#e11d48" stroke-width="3"/>
+                        <text x="16" y="34" fill="#e11d48" font-family="Playfair Display, serif" font-size="22" font-weight="bold">A</text>
+                        <text x="16" y="54" fill="#e11d48" font-size="18">♥</text>
+                        <text x="50" y="88" text-anchor="middle" fill="#e11d48" font-size="44">♥</text>
+                    </svg>
+
+                    <!-- Main Center Luxury Golden Crown SVG -->
+                    <svg class="relative z-10 w-56 sm:w-68 animate-float drop-shadow-[0_0_30px_rgba(245,185,66,0.55)]" viewBox="0 0 220 180" fill="none">
+                        <defs>
+                            <linearGradient id="crownGold" x1="0" y1="0" x2="220" y2="180" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#fff3b0"/>
+                                <stop offset="0.45" stop-color="#f5b942"/>
+                                <stop offset="1" stop-color="#b47b0f"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Crown Body -->
+                        <path d="M24 134L12 46L64 84L110 22L156 84L208 46L196 134H24Z" fill="url(#crownGold)" stroke="#fff3b0" stroke-width="4" stroke-linejoin="round"/>
+                        <!-- Crown Base Band -->
+                        <rect x="20" y="138" width="180" height="22" rx="11" fill="#10141d" stroke="url(#crownGold)" stroke-width="4"/>
+                        <!-- Gemstones -->
+                        <circle cx="110" cy="106" r="11" fill="#e11d48" stroke="#fff3b0" stroke-width="2.5"/>
+                        <circle cx="64" cy="110" r="8" fill="#10b981" stroke="#fff3b0" stroke-width="2"/>
+                        <circle cx="156" cy="110" r="8" fill="#10b981" stroke="#fff3b0" stroke-width="2"/>
+                        <!-- Crown Tips -->
+                        <circle cx="110" cy="18" r="8" fill="#fde68a"/>
+                        <circle cx="12" cy="42" r="6" fill="#fde68a"/>
+                        <circle cx="208" cy="42" r="6" fill="#fde68a"/>
+                    </svg>
+
+                    <!-- Floating Gold Poker Chip SVG (Right) -->
+                    <svg class="absolute right-2 sm:right-4 top-4 w-24 sm:w-28 animate-float-alt drop-shadow-[0_0_25px_rgba(245,185,66,0.45)]" style="animation-delay: 1s;" viewBox="0 0 100 100" fill="none">
+                        <circle cx="50" cy="50" r="46" fill="#10141d" stroke="#f5b942" stroke-width="6"/>
+                        <circle cx="50" cy="50" r="36" stroke="#fde68a" stroke-width="4" stroke-dasharray="10 8"/>
+                        <circle cx="50" cy="50" r="22" fill="#f5b942"/>
+                        <text x="50" y="58" text-anchor="middle" fill="#07090e" font-family="Playfair Display, serif" font-size="24" font-weight="900">₺</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. QUICK TRUST BAR -->
+    <section class="relative z-10 border-y border-gold-400/20 bg-obsidianCard/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 text-center">
+                <div class="flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-headset text-gold-400 text-lg"></i>
+                    <span class="text-xs sm:text-sm font-bold text-gray-200">7/24 Canlı Destek</span>
+                </div>
+                <div class="flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-bolt text-emeraldGlow text-lg"></i>
+                    <span class="text-xs sm:text-sm font-bold text-gray-200">Hızlı Çekim</span>
+                </div>
+                <div class="flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-certificate text-gold-400 text-lg"></i>
+                    <span class="text-xs sm:text-sm font-bold text-gray-200">Lisanslı &amp; Güvenilir</span>
+                </div>
+                <div class="flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-mobile-screen-button text-emeraldGlow text-lg"></i>
+                    <span class="text-xs sm:text-sm font-bold text-gray-200">Mobil Uyumlu</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PROMO CODE COPY-TO-CLIPBOARD BOX -->
+    <section class="relative z-10 py-12 max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="glass rounded-3xl p-6 sm:p-8 border border-gold-400/35 text-center relative overflow-hidden">
+            <span class="inline-block px-3 py-1 rounded-full bg-rubyGlow/20 text-rubyGlow text-xs font-extrabold uppercase tracking-wider mb-3">
+                Betkolik Özel Promosyon Kodu
+            </span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">
+                Ekstra <span class="text-gold-gradient">%50 Hoş Geldin Bonusu</span> İçin Kodu Kopyala
+            </h2>
+            <p class="text-sm text-gray-400 mb-6">Kayıt sırasında aşağıdaki kodu girerek maksimum hoş geldin paketini hemen aktif edin.</p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
+                <div class="w-full sm:flex-1 px-5 py-3.5 rounded-xl bg-obsidian border-2 border-dashed border-gold-400/60 font-mono font-black text-xl tracking-[0.2em] text-gold-300 select-all" id="promo-code-text">
+                    BETKOLIKVIP
+                </div>
+                <button onclick="copyPromoCode()" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gold-400 hover:bg-gold-300 text-obsidian font-extrabold text-sm flex items-center justify-center gap-2 transition-all shadow-lg shadow-gold-400/25">
+                    <i class="fa-regular fa-copy"></i>
+                    <span id="copy-btn-label">Kodu Kopyala</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. TOP 3 RECOMMENDED AFFILIATE OFFERS / BONUS CARDS -->
+    <section class="relative z-10 py-10 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-10">
+            <span class="text-gold-400 text-xs font-extrabold uppercase tracking-[0.25em]">Betkolik Özel Kampanyalar 2026</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+                Özel <span class="text-gold-gradient">Bonus Fırsatları</span>
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+            <!-- Offer Card #1 (500 TL + 500 Freespin Deneme Bonusu) -->
+            <div class="offer-card glass rounded-3xl p-6 sm:p-7 border-2 border-gold-400/70 relative flex flex-col justify-between shadow-2xl shadow-gold-400/10">
+                <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gold-400 text-obsidian text-xs font-black uppercase tracking-wider shadow-lg whitespace-nowrap">
+                    #1 EN POPÜLER
+                </div>
+                <div>
+                    <div class="flex items-center justify-between mb-4 mt-2">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-10 h-10 rounded-xl bg-gold-400/20 text-gold-400 flex items-center justify-center text-lg font-black">
+                                <i class="fa-solid fa-crown"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg leading-tight">Deneme Bonusu</h3>
+                                <div class="text-gold-400 text-xs mt-0.5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <span class="text-white font-bold ml-1">9.9/10</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-obsidian/80 border border-gold-400/25 p-4 text-center mb-5">
+                        <div class="text-xs text-gray-400 uppercase font-semibold">Yeni Üyelere Özel</div>
+                        <div class="text-2xl font-black text-gold-gradient mt-1">500 TL + 500 Freespin</div>
+                        <div class="text-xs text-emeraldGlow font-bold mt-0.5">Deneme Bonusu ve Bedava Dönüş Fırsatı</div>
+                    </div>
+
+                    <ul class="space-y-2.5 text-sm text-gray-300 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> Yeni Üyelere Özel Anında Tanımlama</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> Popüler Slotlarda Geçerli Freespin</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> Hızlı ve Güvenli Çekim Seçenekleri</li>
+                    </ul>
+                </div>
+
+                <a href="https://www.betkolik1289.com/?btag=2145772" target="_blank" rel="nofollow sponsored"
+                   class="btn-cta-gold w-full py-3.5 rounded-xl font-black text-sm flex items-center justify-center gap-2 text-center">
+                    Bonusu Al &amp; Oyna →
+                </a>
+            </div>
+
+            <!-- Offer Card #2 (%15 Çevrimsiz Yatırım Bonusu) -->
+            <div class="offer-card glass rounded-3xl p-6 sm:p-7 border border-white/15 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-10 h-10 rounded-xl bg-emeraldGlow/20 text-emeraldGlow flex items-center justify-center text-lg font-black">
+                                <i class="fa-solid fa-shield-heart"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg leading-tight">%15 Çevrimsiz Yatırım Bonusu</h3>
+                                <div class="text-gold-400 text-xs mt-0.5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                    <span class="text-white font-bold ml-1">9.8/10</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-emeraldGlow/15 text-emeraldGlow text-[10px] font-bold uppercase">Çevrimsiz</span>
+                    </div>
+
+                    <div class="rounded-2xl bg-obsidian/80 border border-white/10 p-4 text-center mb-5">
+                        <div class="text-xs text-gray-400 uppercase font-semibold">Her Yatırımda Geçerli</div>
+                        <div class="text-2xl font-black text-emeraldGlow mt-1">%15 Çevrimsiz</div>
+                        <div class="text-xs text-gray-300 font-semibold mt-0.5">Anında Ek Bakiye Avantajı</div>
+                    </div>
+
+                    <ul class="space-y-2.5 text-sm text-gray-300 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> Çevrim Şartı Olmadan Her Yatırımda</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> Papara, Havale &amp; Kripto Geçerli</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> 7/24 Anında Hesaba Aktarım</li>
+                    </ul>
+                </div>
+
+                <a href="https://www.betkolik1289.com/?btag=2145772" target="_blank" rel="nofollow sponsored"
+                   class="btn-emerald w-full py-3.5 rounded-xl font-black text-sm text-obsidian flex items-center justify-center gap-2 text-center">
+                    Hemen Giriş Yap →
+                </a>
+            </div>
+
+            <!-- Offer Card #3 (%100 Hoş Geldin / Casino Bonusu) -->
+            <div class="offer-card glass rounded-3xl p-6 sm:p-7 border border-white/15 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-10 h-10 rounded-xl bg-rubyGlow/20 text-rubyGlow flex items-center justify-center text-lg font-black">
+                                <i class="fa-solid fa-fire"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg leading-tight">%100 Hoş Geldin / Casino Bonusu</h3>
+                                <div class="text-gold-400 text-xs mt-0.5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                    <span class="text-white font-bold ml-1">9.7/10</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-rubyGlow/15 text-rubyGlow text-[10px] font-bold uppercase">Popüler</span>
+                    </div>
+
+                    <div class="rounded-2xl bg-obsidian/80 border border-white/10 p-4 text-center mb-5">
+                        <div class="text-xs text-gray-400 uppercase font-semibold">İlk Yatırıma Özel</div>
+                        <div class="text-2xl font-black text-rubyGlow mt-1">5.000 TL'ye Varan</div>
+                        <div class="text-xs text-gray-300 font-semibold mt-0.5">%100 Spor &amp; Casino Hoş Geldin Bonusu</div>
+                    </div>
+
+                    <ul class="space-y-2.5 text-sm text-gray-300 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> Spor ve Casino Alanlarında Geçerli</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> Canlı Destek ile Kolay Aktivasyon</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-check-circle text-emeraldGlow"></i> Mobil Uyumlu Kesintisiz Oyun</li>
+                    </ul>
+                </div>
+
+                <a href="https://www.betkolik1289.com/?btag=2145772" target="_blank" rel="nofollow sponsored"
+                   class="btn-ruby w-full py-3.5 rounded-xl font-black text-sm text-white flex items-center justify-center gap-2 text-center">
+                    Fırsatı Yakala →
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Subtle Terms Footnote -->
+        <p class="text-center text-xs text-gray-400 mt-6 flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-circle-info text-gold-400"></i>
+            <span>Bonus şartları ve limitleri güncel sitede değişiklik gösterebilir. Promosyonlar sayfasından güncel şartları kontrol edin.</span>
+        </p>
+    </section>
+
+    <!-- 5. RESPONSIBLE GAMING FOOTER (18+) -->
+    <footer class="relative z-10 mt-12 border-t border-white/10 bg-obsidianCard/60 py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center space-y-4">
+            <div class="flex flex-wrap items-center justify-center gap-4 text-xs text-gray-400">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border-2 border-rubyGlow text-rubyGlow font-black text-xs">18+</span>
+                <span class="font-semibold text-gray-300">Sorumlu Oyun İlkeleri</span>
+                <span>•</span>
+                <span>Kumar bağımlılık yapabilir. Lütfen bilinçli oynayın.</span>
+            </div>
+            <p class="text-[11px] text-gray-500 max-w-2xl mx-auto">
+                Bu sayfa bağımsız bir bilgilendirme ve affiliate (iş ortaklığı) yönlendirme sayfasıdır. Sitede yer alan bağlantılar sponsorlu yönlendirme linkleri içerebilir. © 2026 BETKOLİK — Resmi Bonus &amp; Giriş.
+            </p>
+        </div>
+    </footer>
+
+    <!-- 6. STICKY BOTTOM MOBILE-FRIENDLY AFFILIATE CTA BAR -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 glass border-t border-gold-400/40 px-4 py-3 shadow-[0_-10px_30px_rgba(0,0,0,0.65)]">
+        <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-9 h-9 rounded-lg bg-gold-400/20 text-gold-400 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <div class="truncate">
+                    <div class="text-xs sm:text-sm font-black text-white truncate">BETKOLİK: 500 TL + 500 Freespin</div>
+                    <div class="text-[10px] sm:text-xs text-emeraldGlow font-semibold truncate">Kod: BETKOLIKVIP • %15 Çevrimsiz</div>
+                </div>
+            </div>
+            <a href="https://www.betkolik1289.com/?btag=2145772" target="_blank" rel="nofollow sponsored"
+               class="btn-cta-gold px-5 sm:px-7 py-2.5 sm:py-3 rounded-xl font-black text-xs sm:text-sm whitespace-nowrap shrink-0">
+                Bonusu Al →
+            </a>
+        </div>
+    </div>
+
+    <!-- Custom Toast Feedback -->
+    <div id="toast" class="fixed top-24 right-4 z-[100] hidden items-center gap-2.5 px-5 py-3 rounded-xl bg-emeraldGlow text-obsidian font-extrabold text-sm shadow-2xl">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-msg">Kod kopyalandı!</span>
+    </div>
+
+    <script>
+        // Countdown Timer Logic (starts at 02:45:19 and loops)
+        let totalSeconds = (2 * 3600) + (45 * 60) + 19;
+        const hEl = document.getElementById('cd-hours');
+        const mEl = document.getElementById('cd-mins');
+        const sEl = document.getElementById('cd-secs');
+
+        setInterval(() => {
+            if (totalSeconds <= 0) totalSeconds = 3 * 3600;
+            totalSeconds--;
+            const h = Math.floor(totalSeconds / 3600);
+            const m = Math.floor((totalSeconds % 3600) / 60);
+            const s = totalSeconds % 60;
+            hEl.textContent = String(h).padStart(2, '0');
+            mEl.textContent = String(m).padStart(2, '0');
+            sEl.textContent = String(s).padStart(2, '0');
+        }, 1000);
+
+        // Copy Promo Code to Clipboard (iFrame safe using document.execCommand)
+        function copyPromoCode() {
+            const code = document.getElementById('promo-code-text').innerText.trim();
+            const tempInput = document.createElement('textarea');
+            tempInput.value = code;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const label = document.getElementById('copy-btn-label');
+            label.textContent = 'Kopyalandı!';
+            showToast('Promosyon kodu kopyalandı: ' + code);
+
+            setTimeout(() => {
+                label.textContent = 'Kodu Kopyala';
+            }, 2500);
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
